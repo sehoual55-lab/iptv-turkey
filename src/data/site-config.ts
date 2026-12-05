@@ -22,7 +22,7 @@ export const siteConfig = {
 
   contact: {
     /** wa.me format: country code + number, digits only, no + or spaces. */
-    whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '447412$1820$2613',
+    whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '447412820613',
     /** Support address. Rendered in the footer and in Organization schema. */
     email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? 'xyz905391@gmail.com',
     /** Free-text placeholder — replace with your registered business details. */

@@ -49,7 +49,7 @@ Vercel for production.
 | Variable | Purpose |
 | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Canonical origin, no trailing slash. Used for canonicals, Open Graph and JSON-LD. |
-| `NEXT_PUBLIC_WHATSAPP_NUMBER` | Country code + number, digits only (`447412$1820$2613`). Drives every WhatsApp link and the order handoff. |
+| `NEXT_PUBLIC_WHATSAPP_NUMBER` | Country code + number, digits only (`447412820613`). Drives every WhatsApp link and the order handoff. |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | Optional. Leave unset to keep support on WhatsApp only — nothing renders when empty. |
 | `NEXT_PUBLIC_CHECKOUT_URL` | Optional external checkout. When empty, orders go to WhatsApp instead. |
 | `NEXT_PUBLIC_ORDER_ENDPOINT` | Apps Script web-app URL that records orders in the Google Sheet. Empty disables logging. |
