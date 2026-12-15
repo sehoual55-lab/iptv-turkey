@@ -1,0 +1,29 @@
+# IPTV Turkey
+
+> IPTV Turkey paketlerini, uyumlu cihazları ve Türkçe kurulum rehberlerini keşfedin. Smart TV, Android TV ve Fire TV Stick için esnek çözümleri karşılaştırın.
+
+## Main pages
+- [Home](https://iptv-turkey.site/)
+- [blog](https://iptv-turkey.site/blog/)
+- [blog/iptv turkey m3u](https://iptv-turkey.site/blog/iptv-turkey-m3u/)
+- [blog/iptv turkey nedir](https://iptv-turkey.site/blog/iptv-turkey-nedir/)
+- [blog/turkey iptv m3u kurulum](https://iptv-turkey.site/blog/turkey-iptv-m3u-kurulum/)
+- [cerez politikasi](https://iptv-turkey.site/cerez-politikasi/)
+- [gizlilik politikasi](https://iptv-turkey.site/gizlilik-politikasi/)
+- [hakkimizda](https://iptv-turkey.site/hakkimizda/)
+- [iade politikasi](https://iptv-turkey.site/iade-politikasi/)
+- [iletisim](https://iptv-turkey.site/iletisim/)
+- [kullanim kosullari](https://iptv-turkey.site/kullanim-kosullari/)
+- [kurulum](https://iptv-turkey.site/kurulum/)
+- [kurulum/android tv](https://iptv-turkey.site/kurulum/android-tv/)
+- [kurulum/fire tv stick](https://iptv-turkey.site/kurulum/fire-tv-stick/)
+- [kurulum/mobil](https://iptv-turkey.site/kurulum/mobil/)
+- [kurulum/smart tv](https://iptv-turkey.site/kurulum/smart-tv/)
+- [paketler](https://iptv-turkey.site/paketler/)
+- [site.webmanifest](https://iptv-turkey.site/site.webmanifest)
+- [sss](https://iptv-turkey.site/sss/)
+- [telif hakki sikayeti](https://iptv-turkey.site/telif-hakki-sikayeti/)
+
+## Optional
+- [Full details](https://iptv-turkey.site/llms-full.txt)
+- [Sitemap](https://iptv-turkey.site/sitemap.xml)
