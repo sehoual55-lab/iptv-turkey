@@ -27,13 +27,15 @@ export const showChannelCounts = false;
  * additional simultaneous connection costs `extraConnectionDiscount` less.
  * Set the discount to 0 to charge full price for every connection.
  */
-export const extraConnectionDiscount = 0.15;
+export const extraConnectionDiscount = 0.1;   // 2026-12-16: agence-iptv.store packs (each extra connection = 90 %)
 export const maxConnections = 5;
 
 /** Total for a plan at a given number of simultaneous connections. */
 export function planTotal(plan: Plan, connections: number): number {
   const extras = Math.max(0, connections - 1);
-  return plan.price + extras * plan.price * (1 - extraConnectionDiscount);
+  if (extras === 0) return plan.price;
+  // total rounded to a clean ,99 (owner rule 2026-12-16)
+  return Math.round((Math.round(plan.price + extras * plan.price * (1 - extraConnectionDiscount)) - 0.01) * 100) / 100;
 }
 
 export type Plan = {
@@ -60,9 +62,9 @@ export type Plan = {
 export const plans: Plan[] = [
   {
     id: 'bronze',
-    name: 'Bronze',
+    name: 'Bronz',
     months: 12,
-    bonusMonths: 0,
+    bonusMonths: 3,
     price: 39.99,
     connections: 1,
     features: [
@@ -89,7 +91,7 @@ export const plans: Plan[] = [
   },
   {
     id: 'gold',
-    name: 'Gold',
+    name: 'Altın',
     months: 15,
     bonusMonths: 3,
     price: 49.99,
@@ -120,7 +122,7 @@ export const plans: Plan[] = [
   },
   {
     id: 'platinum',
-    name: 'Platinum',
+    name: 'Platin',
     months: 15,
     bonusMonths: 3,
     price: 59.99,
@@ -149,9 +151,9 @@ export const plans: Plan[] = [
   },
   {
     id: 'exclusive',
-    name: 'Exclusive',
+    name: 'Özel',
     months: 24,
-    bonusMonths: 3,
+    bonusMonths: 0,
     price: 84.99,
     connections: 1,
     solid: true,
