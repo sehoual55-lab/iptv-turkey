@@ -15,7 +15,7 @@ export function CheckoutTrigger({
 }) {
   return (
     <a
-      href={whatsappLink('Merhaba, bir IPTV aboneliği istiyorum, nasıl ödeme yapabilirim?')}
+      href={whatsappLink('Merhaba, bir IPTV aboneliği istiyorum, nasıl ödeme yapabilirim? (iptv-turkey.site)')}
       target="_blank"
       rel="noopener noreferrer"
       className={className}

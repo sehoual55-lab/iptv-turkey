@@ -39,7 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="tr">
       <body className="flex min-h-screen flex-col">
         <script src="/wa-lang.js" defer />
-        {/* WA-ORDER */}<Script src="/wa-order.js?v=wa2n" strategy="beforeInteractive" />
+        {/* WA-ORDER */}<Script src="/wa-order.js?v=wa2nt" strategy="beforeInteractive" />
         <StructuredData data={[organizationSchema(), websiteSchema()]} />
 
         <a
