@@ -9,7 +9,7 @@ import { Logo } from './Logo';
 import { CheckoutTrigger } from './CheckoutTrigger';
 import { mainNav, siteConfig, whatsappLink } from '@/data/site-config';
 
-/** Formats 447412836986 as +44 7412 836 986 for display. */
+/** Formats 16615413954 as +1 (661) 541-3954 for display. */
 function prettyPhone(digits: string): string {
   return `+${digits.slice(0, 2)} ${digits.slice(2, 6)} ${digits.slice(6)}`;
 }
